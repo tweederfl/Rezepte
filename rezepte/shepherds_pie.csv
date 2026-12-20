@@ -1,0 +1,31 @@
+rezept_id;rezeptname;portionen;originalportionen;kategorie;typ;position;menge;einheit;zutat;anweisung;notiz;quelle
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;1;1;EL;Sonnenblumenöl;;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;2;1;Stück;Zwiebel;;groß, gehackt;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;3;2–3;Stück;Karotten;;mittelgroß, gehackt;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;4;500;g;Lammhackfleisch;;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;5;2;EL;Tomatenmark;;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;6;;;Worcestersauce;;großzügiger Schuss;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;7;500;ml;Rinderbrühe;;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;8;900;g;Kartoffeln;;mehligkochend, in Stücke geschnitten;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;9;85;g;Butter;;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;10;3;EL;Milch;;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;11;;;Salz;;für das Kartoffelkochwasser;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;1;;;;Zwiebel und Karotten im heißen Öl einige Minuten weich dünsten.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;2;;;;Hitze erhöhen, Lammhack zerkleinern und braun anbraten. Überschüssiges Fett abgießen.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;3;;;;Tomatenmark und Worcestersauce einrühren und einige Minuten mitbraten.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;4;;;;Brühe angießen und 40 Minuten sanft köcheln. Nach 20 Minuten den Deckel abnehmen.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;5;;;;Ofen auf 180 °C Ober-/Unterhitze (160 °C Umluft) vorheizen. Kartoffeln in Salzwasser 10–15 Minuten weich kochen, abgießen und mit Butter und Milch stampfen.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;6;;;;Fleischfüllung in eine Auflaufform füllen, Püree darauf verteilen und mit einer Gabel Rillen ziehen.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;7;;;;20–25 Minuten backen, bis die Oberfläche Farbe bekommt und die Füllung am Rand blubbert.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Schritt;8;;;;Vor dem Servieren 5 Minuten ruhen lassen.;;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Info;1;;;;;Original: No-fuss shepherd’s pie von Barney Desmazery, Good Food (März 2009).;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Info;2;;;;;Vorbereitung 15 Minuten, Garzeit 60 Minuten, insgesamt 75 Minuten laut Quelle. Einfach.;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Info;3;;;;;"Das vorbereitete Gericht vor dem Backen einfrieren (bis zu einem Monat); die Quelle nennt widersprüchliche Temperaturen für direktes Backen aus dem Gefrierzustand (160/140 °C bzw. 170/150 °C Ober-/Unterhitze/Umluft, jeweils 60–80 Minuten).";https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Info;4;;;;;Mit Rinderhack statt Lammhack heißt das Gericht Cottage Pie.;https://www.bbcgoodfood.com/recipes/shepherds-pie
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;12;2;Stück;Knoblauchzehen;;Optional, nicht im Original;ChatGPT-Ergänzung (20.12.2026)
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;13;150;g;TK-Erbsen;;Optional, nicht im Original;ChatGPT-Ergänzung (20.12.2026)
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;14;1;TL;Thymian;;Optional, nicht im Original;ChatGPT-Ergänzung (20.12.2026)
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;15;1;TL;Rosmarin;;Optional, nicht im Original;ChatGPT-Ergänzung (20.12.2026)
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;16;100;ml;Rotwein;;Optional, nicht im Original;ChatGPT-Ergänzung (20.12.2026)
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;17;50;g;Cheddar;;Optional, nicht im Original, gerieben, für die Kruste;ChatGPT-Ergänzung (20.12.2026)
+shepherds_pie;Shepherd’s Pie;4;4;Hauptgerichte;Zutat;18;;;Pfeffer;;Optional, nicht im Original, nach Geschmack;ChatGPT-Ergänzung (20.12.2026)
